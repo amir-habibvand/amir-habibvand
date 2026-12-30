@@ -1,9 +1,35 @@
-# Hi, I'm Amir 👋
+<p>
+<a href="https://amirhabibvand.dev"><picture>
+<source srcset="assets/banner-dark.svg" media="(prefers-color-scheme: dark)">
+<img src="assets/banner-light.svg" width="100%" alt="Amir Habibvand. Small, fast, keyboard-first tools for Mac.">
+</picture></a>
+</p>
 
-### Projects
+I build open-source Mac apps in Rust. They run on your own Mac, need no account, and open with a keystroke.
 
-- **[Pst](https://pst.amirhabibvand.dev)**: a private, keyboard-first clipboard manager for Mac, written in Rust.
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://github.com/amir-habibvand/pst"><picture>
+<source srcset="assets/pst-dark.png" media="(prefers-color-scheme: dark)">
+<img src="assets/pst-light.png" alt="The Pst window: recent copies and a preview">
+</picture></a>
+<h3><img src="assets/pst-icon.png" width="32" height="32" alt="" align="top"> <a href="https://github.com/amir-habibvand/pst">Pst</a></h3>
+<p><b>Everything you copied, a few keystrokes away.</b><br>A private clipboard manager with search, snippets, text tools and encrypted sync.</p>
+<pre>brew install amir-habibvand/tap/pst</pre>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/amir-habibvand/klid"><picture>
+<source srcset="assets/klid-dark.png" media="(prefers-color-scheme: dark)">
+<img src="assets/klid-light.png" alt="The Klid window: a search field above a list of entries">
+</picture></a>
+<h3><img src="assets/klid-icon.png" width="32" height="32" alt="" align="top"> <a href="https://github.com/amir-habibvand/klid">Klid</a></h3>
+<p><b>Your passwords, a few keystrokes away.</b><br>A password manager for the keyboard and the terminal, with vaults in the open KeePass format.</p>
+<pre>brew install amir-habibvand/tap/klid</pre>
+</td>
+</tr></table>
 
-### Elsewhere
-
-[amirhabibvand.dev](https://amirhabibvand.dev)
+<p align="center">
+<a href="https://amirhabibvand.dev"><b>Website</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/amir-habibvand/homebrew-tap"><b>Homebrew tap</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/sponsors/amir-habibvand"><b>Sponsor</b></a>
+</p>
